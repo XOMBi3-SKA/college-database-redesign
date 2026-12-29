@@ -1,0 +1,32 @@
++----+-----------------------------------------------------+----------+----------+----------+--------+
+| id | test                                                | expected | actual   | error_no | result |
++----+-----------------------------------------------------+----------+----------+----------+--------+
+|  1 | Student in a department that does not exist         | rejected | rejected |     1452 | PASS   |
+|  2 | Two departments with the same name                  | rejected | rejected |     1062 | PASS   |
+|  3 | Two students with the same email                    | rejected | rejected |     1062 | PASS   |
+|  4 | Two instructors with the same email                 | rejected | rejected |     1062 | PASS   |
+|  5 | Course with negative credits                        | rejected | rejected |     3819 | PASS   |
+|  6 | Course with 31 credits                              | rejected | rejected |     3819 | PASS   |
+|  7 | Enrolment for a student that does not exist         | rejected | rejected |     1452 | PASS   |
+|  8 | Enrolment in a course that does not exist           | rejected | rejected |     1452 | PASS   |
+|  9 | Same student enrolled twice in one course           | rejected | rejected |     1062 | PASS   |
+| 10 | Grade outside the approved list                     | rejected | rejected |     3819 | PASS   |
+| 11 | Same teaching record entered twice                  | rejected | rejected |     1062 | PASS   |
+| 12 | Teaching record with an unknown semester            | rejected | rejected |     3819 | PASS   |
+| 13 | Teaching record with the year 1999                  | rejected | rejected |     3819 | PASS   |
+| 14 | Deleting an instructor who has teaching records     | rejected | rejected |     1451 | PASS   |
+| 15 | Classroom with zero capacity                        | rejected | rejected |     3819 | PASS   |
+| 16 | Class booked in a room that does not exist          | rejected | rejected |     1452 | PASS   |
+| 17 | Class that ends before it starts                    | rejected | rejected |     3819 | PASS   |
+| 18 | Log entry with an unknown status                    | rejected | rejected |     3819 | PASS   |
+| 19 | Log entry for a student that does not exist         | rejected | rejected |     1452 | PASS   |
+| 20 | Same instructor and course in a later year          | accepted | accepted |     NULL | PASS   |
+| 21 | System event with no user                           | accepted | accepted |     NULL | PASS   |
+| 22 | KNOWN GAP: two classes in one room at the same time | accepted | accepted |     NULL | PASS   |
+| 23 | KNOWN GAP: schedule row with an unknown semester    | accepted | accepted |     NULL | PASS   |
++----+-----------------------------------------------------+----------+----------+----------+--------+
++-------------------------------------+
+| enrolments_left_for_deleted_student |
++-------------------------------------+
+|                                   0 |
++-------------------------------------+
